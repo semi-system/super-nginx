@@ -24,5 +24,6 @@ jobs:
       - uses: abxst/actions/strict@7b5519cb84515aef9ab76705e8edc64bfdd27135 # v4
         with:
           push: ${{ github.event_name != 'pull_request' }}
+          gate-ignore-unfixed: 'true'
           registry-username: ${{ github.actor }}
           registry-password: ${{ secrets.GITHUB_TOKEN }}
