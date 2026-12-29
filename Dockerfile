@@ -16,6 +16,8 @@ COPY go.mod go.sum ./
 RUN go mod download
 COPY . .
 COPY --from=frontend /web/dist ./web/dist
+# the CI builds this image before publishing, so a failing test blocks the release
+RUN CGO_ENABLED=0 go test ./...
 RUN CGO_ENABLED=0 go build -trimpath -ldflags "-s -w" -o /super-nginx ./cmd/super-nginx
 # /data skeleton: named volumes copy this up on first mount, keeping uid 65532
 # ownership so the nonroot runtime can write (distroless final stage can't RUN mkdir)
