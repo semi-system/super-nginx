@@ -58,6 +58,16 @@
         "major"
       ],
       "enabled": false
+    },
+    {
+      "description": "CI only checks that the interface builds, so somebody has to look at it before a major is merged",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "automerge": false
     }
   ]
 }
