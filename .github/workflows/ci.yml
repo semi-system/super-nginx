@@ -2,7 +2,7 @@ name: Docker Image CI
 
 on:
   schedule:
-    - cron: '0 17 * * *'
+    - cron: '0 18 * * *' # an hour after nginx-distroless, the base image
   push:
     branches: ["main"]
   pull_request:
