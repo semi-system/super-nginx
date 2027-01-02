@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/morningstar-sudo/super-nginx/internal/store"
+	"github.com/semi-system/super-nginx/internal/store"
 )
 
 func TestProxyHostRender(t *testing.T) {

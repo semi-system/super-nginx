@@ -1,4 +1,4 @@
-module github.com/morningstar-sudo/super-nginx
+module github.com/semi-system/super-nginx
 
 go 1.26.0
 

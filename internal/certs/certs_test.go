@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/go-acme/lego/v4/lego"
-	"github.com/morningstar-sudo/super-nginx/internal/store"
+	"github.com/semi-system/super-nginx/internal/store"
 )
 
 func TestSharedHTTPProviderRoutesByDomainAndToken(t *testing.T) {

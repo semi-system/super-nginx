@@ -17,7 +17,7 @@ services:
     restart: "no"
 
   super-nginx:
-    image: ghcr.io/morningstar-sudo/super-nginx
+    image: ghcr.io/semi-system/super-nginx
     # build: .            # uncomment to build locally instead of using a pulled image
     depends_on:
       init:

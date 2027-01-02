@@ -1,7 +1,7 @@
 # super-nginx
 
 Web UI quản lý nginx (proxy hosts, SSL/ACME, mail proxy, WAF) trên base image
-[nginx-distroless](https://github.com/morningstar-sudo/nginx-distroless):
+[nginx-distroless](https://github.com/semi-system/nginx-distroless):
 distroless, nonroot, readonly-rootfs, không shell. Toàn bộ backend + UI là
 **một** Go static binary (`/usr/sbin/super-nginx`) thay entrypoint của base:
 supervisor nginx + REST API + frontend embed.
