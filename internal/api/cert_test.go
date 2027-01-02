@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/morningstar-sudo/super-nginx/internal/store"
+	"github.com/semi-system/super-nginx/internal/store"
 )
 
 func TestCertUsage(t *testing.T) {

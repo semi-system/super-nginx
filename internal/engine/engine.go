@@ -17,9 +17,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/morningstar-sudo/super-nginx/internal/stats"
-	"github.com/morningstar-sudo/super-nginx/internal/store"
-	"github.com/morningstar-sudo/super-nginx/internal/supervisor"
+	"github.com/semi-system/super-nginx/internal/stats"
+	"github.com/semi-system/super-nginx/internal/store"
+	"github.com/semi-system/super-nginx/internal/supervisor"
 )
 
 const (

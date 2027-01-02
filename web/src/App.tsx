@@ -136,8 +136,8 @@ export default function App() {
           {tab() === 'Settings' && <Settings onLogout={() => setUser(null)} />}
           <footer class="footer">
             © {new Date().getFullYear()}{' '}
-            <a href="https://github.com/morningstar-sudo" target="_blank" rel="noreferrer">
-              morningstar-sudo
+            <a href="https://github.com/semi-system" target="_blank" rel="noreferrer">
+              semi-system
             </a>
           </footer>
         </div>

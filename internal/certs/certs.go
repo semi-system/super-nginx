@@ -30,8 +30,8 @@ import (
 	"github.com/go-acme/lego/v4/providers/dns"
 	"github.com/go-acme/lego/v4/registration"
 
-	"github.com/morningstar-sudo/super-nginx/internal/engine"
-	"github.com/morningstar-sudo/super-nginx/internal/store"
+	"github.com/semi-system/super-nginx/internal/engine"
+	"github.com/semi-system/super-nginx/internal/store"
 )
 
 const acmeDir = "/data/acme"
